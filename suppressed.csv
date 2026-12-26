@@ -1,0 +1,5 @@
+plate,a,b,x,y
+all_shadow,200,0,140,0
+mostly_shadow,160,40,112,40
+mostly_lit,40,160,28,160
+all_lit,0,200,0,200

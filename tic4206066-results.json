@@ -1,0 +1,193 @@
+{
+  "data": {
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=80.85983&dec=-1.32697&y=7&x=7&units=px&sector=110",
+    "release": 148,
+    "total": 10602,
+    "used": 9114,
+    "cadence_seconds": 200.01052544103004,
+    "flux_bkg_all_zero": true,
+    "t_min": 4345.502580554428,
+    "t_max": 4370.672771905126,
+    "clean_sha256": "8fc32db861a0fc1b71918c962518f55cde8f732702def7b30cd3c8484c06425d"
+  },
+  "sideband_check": {
+    "mean_ppm": -4606.237063975571,
+    "median_ppm": 503.5387526062807,
+    "lowest_two_btjd": [
+      4348.7550865206695,
+      4348.757401471481
+    ],
+    "lowest_two_ppm": [
+      -282986.3778681696,
+      -69336.02088045022
+    ]
+  },
+  "signals": [
+    {
+      "prediction": {
+        "toi": "7930.02",
+        "epoch_btjd": 3998.736,
+        "period_days": 3.182785,
+        "duration_hours": 1.77524,
+        "expected_ppm": 461.53
+      },
+      "events": [
+        {
+          "cycle": 109,
+          "mid_btjd": 4345.659565,
+          "count": 27,
+          "ppm": 237.11212014169521
+        },
+        {
+          "cycle": 110,
+          "mid_btjd": 4348.84235,
+          "count": 26,
+          "ppm": 539.6449196680654
+        },
+        {
+          "cycle": 111,
+          "mid_btjd": 4352.025135,
+          "count": 29,
+          "ppm": 518.8245604731986
+        },
+        {
+          "cycle": 112,
+          "mid_btjd": 4355.20792,
+          "count": 31,
+          "ppm": 447.4456108063944
+        },
+        {
+          "cycle": 113,
+          "mid_btjd": 4358.390705,
+          "count": 0,
+          "ppm": null
+        },
+        {
+          "cycle": 114,
+          "mid_btjd": 4361.57349,
+          "count": 26,
+          "ppm": 378.2820899087461
+        },
+        {
+          "cycle": 115,
+          "mid_btjd": 4364.756275,
+          "count": 26,
+          "ppm": 429.3333481057383
+        },
+        {
+          "cycle": 116,
+          "mid_btjd": 4367.93906,
+          "count": 26,
+          "ppm": 538.8486343185825
+        }
+      ],
+      "mean_ppm": 441.3558976317744,
+      "median_ppm": 447.4456108063944,
+      "leave_one_out_ppm": [
+        424.97439395905917,
+        475.3965272134542
+      ],
+      "aperture_ppm": {
+        "3": 467.08901288823967,
+        "5": 441.3558976317744,
+        "7": 397.18574025573025
+      },
+      "sky_radius_ppm": {
+        "3.0": 490.8411312298252,
+        "3.6": 441.3558976317744,
+        "4.0": 363.8092032420005
+      },
+      "linear_window_ppm": {
+        "4": 432.64304988733096,
+        "5": 441.3558976317744,
+        "6": 421.87876473928293
+      },
+      "quadratic_ppm": 430.107867089269,
+      "raw_no_sky_ppm": 616.1121880208874,
+      "controls": {
+        "count": 59,
+        "mean_ppm": 577.375101281949,
+        "std_ppm": 1038.7397457630432,
+        "min_ppm": -141.467912462808,
+        "max_ppm": 3011.577539042472,
+        "q99_ppm": 2975.9191655186696,
+        "at_least_observed": 11,
+        "injected_median_increment_ppm": 414.1579962893583,
+        "injected_fraction_above_q99": 0.1694915254237288,
+        "median_stat_min_ppm": -187.39276416554696,
+        "median_stat_max_ppm": 248.7206203716971,
+        "median_stat_q99_ppm": 237.38811575397202,
+        "median_stat_at_least_observed": 0,
+        "median_stat_injected_fraction_above_q99": 0.9830508474576272
+      }
+    },
+    {
+      "prediction": {
+        "toi": "7930.01",
+        "epoch_btjd": 4000.865,
+        "period_days": 11.13274,
+        "duration_hours": 1.52073,
+        "expected_ppm": 910.28
+      },
+      "events": [
+        {
+          "cycle": 31,
+          "mid_btjd": 4345.97994,
+          "count": 21,
+          "ppm": 1341.6203047830675
+        },
+        {
+          "cycle": 32,
+          "mid_btjd": 4357.11268,
+          "count": 26,
+          "ppm": 1271.1780016344799
+        },
+        {
+          "cycle": 33,
+          "mid_btjd": 4368.24542,
+          "count": 25,
+          "ppm": 1294.5475878135505
+        }
+      ],
+      "mean_ppm": 1302.448631410366,
+      "median_ppm": 1294.5475878135505,
+      "leave_one_out_ppm": [
+        1282.8627947240152,
+        1318.083946298309
+      ],
+      "aperture_ppm": {
+        "3": 1266.6001626832956,
+        "5": 1302.448631410366,
+        "7": 1321.4702152254133
+      },
+      "sky_radius_ppm": {
+        "3.0": 1272.3000571258565,
+        "3.6": 1302.448631410366,
+        "4.0": 1382.31210602018
+      },
+      "linear_window_ppm": {
+        "4": 1312.1691317484883,
+        "5": 1302.448631410366,
+        "6": 1320.9984835219393
+      },
+      "quadratic_ppm": 1327.7322810300773,
+      "raw_no_sky_ppm": 5099.745318733153,
+      "controls": {
+        "count": 286,
+        "mean_ppm": 129.3594759706244,
+        "std_ppm": 396.8602147043692,
+        "min_ppm": -294.99915524994464,
+        "max_ppm": 2195.8633465722937,
+        "q99_ppm": 2015.6409803549045,
+        "at_least_observed": 9,
+        "injected_median_increment_ppm": 831.3399202160724,
+        "injected_fraction_above_q99": 0.03146853146853147,
+        "median_stat_min_ppm": -348.3718887749969,
+        "median_stat_max_ppm": 584.3657244863076,
+        "median_stat_q99_ppm": 459.09286996901034,
+        "median_stat_at_least_observed": 0,
+        "median_stat_injected_fraction_above_q99": 1.0
+      }
+    }
+  ]
+}

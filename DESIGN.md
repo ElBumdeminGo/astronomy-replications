@@ -1,0 +1,33 @@
+# A prospective Earth-shadow test at Hamburg Observatory
+
+On exposures taken before Sputnik, do isolated, single-exposure optical detections occur less often in directions where Earth would hide the Sun from an object at geosynchronous distance?
+
+This is a proposed application of the count tests. No plates have been analyzed, no sample has been selected, and no application has been filed. The numerical choices below are proposed study settings. A future study would need to implement the image processing, shadow mapping and survey calibration.
+
+## Registration and sample
+
+[Project Lost Light](https://www.researchhub.com/lostlight) accepts proposals from citizen scientists and research teams worldwide through 15 January 2027. Prior authors of peer-reviewed Palomar transient studies, VASCO members, organizers and judges are excluded from prize competition. Check eligibility and submit the plan through ResearchHub **before analysis**. Follow the [project criteria](https://lostlightproject.netlify.app/#criteria) and [replication recommendations](https://vasconsite.wordpress.com/2026/07/11/replications-validations-and-exciting-developments/). Obtain review and agree on the extraction and sample-registration sequence before touching survey data.
+
+Use the [Hamburg-Bergedorf 80 cm Großer Schmidtspiegel](https://www.plate-archive.org/applause/info/hs-history/hs-telescopes-and-plate-archives/), operating from 1954, [APPLAUSE DR4 archive 102](https://www.plate-archive.org/cms/documentation/archives/). This series includes prism observations. The [plate catalogue](https://www.plate-archive.org/metadata/applause_dr4/plate/) alone cannot establish scan availability. No claim is made about the number of qualifying pairs, their sky coverage or their statistical power.
+
+1. Join plates to [exposures](https://www.plate-archive.org/metadata/applause_dr4/exposure/), scans and astrometric solutions by plate and scan identifiers. Require full-resolution images, direct photographs (method 1), one continuous optical exposure of at least 1,800 seconds, and an end time before 1957-10-04 00:00 UT. Reconcile time conventions with the original logs. Exclude uncertain clocks exceeding one minute and astrometric fits with RMS residual above 1 arcsecond.
+2. Within each local observing night (noon to noon), sort by start time and plate ID. Pair each unused plate with its earliest unused later match of the same filter and emulsion covering at least 90% of both fields. Use the earlier plate for counting and the later for vetoes. Keep zero-count plates. Publish all exclusions.
+3. Work blind to shadow labels. Adapt the [Solano et al. optical selection](https://arxiv.org/abs/2206.00907) to the scan scale. Require a 5σ detection, elongation below 1.3 and width within two robust standard deviations of nearby unsaturated stars. Mask scratches, saturation, diffraction spikes and the outer 5% of each edge. Reject a counterpart within 5 arcseconds on the comparison plate at 3σ or in Gaia EDR3 or Pan-STARRS DR2, propagating available proper motions. Require catalogue coverage and adequate comparison depth. Keep infrared matches. These detections can still include artifacts.
+
+## Exposure and shadow maps
+
+Use a [42,164 km geocentric radius](https://www.esa.int/esapub/bulletin/bulletin119/bul119_chap8.pdf#page=3). This is a hypothetical shell. No individual detection has a measured distance. At each time, intersect the ray from the rotating observatory through each sky direction with the shell. Use [JPL DE440](https://ssd.jpl.nasa.gov/planets/eph_export.html) and a common inertial frame, documenting historical Earth rotation and time conversions.
+
+From that intersection let Earth and Sun have angular radii `a` and `b`, using [IAU nominal radii](https://www.iau.org/common/Uploaded%20files/IAUGA2015-Resolution-B3-recommended-nominal-conversion.pdf), and angular separation `d`. Classify an entire exposure as shadowed at a position if `d + b < a` throughout, or illuminated if `d > a + b` throughout. Expand the time interval by one minute at each end, bound extrema between samples, and exclude ambiguous, penumbral and crossing positions. Apply identical masks to candidates and controls.
+
+Draw artificial positions uniformly in solid angle within each mask, independently of candidate locations. Inject isolated local stellar profiles into copies of the counting scans, one at a time, with plate-equivalent magnitudes uniform from 14 to 16. Limit the observed sample to the same range. Carry each through the same pipeline, requiring at least 90% local comparison-plate recovery at its brightness in separate injections. For each mask, multiply its solid angle and duration by its recovery fraction. These effective exposures assume the specified flash brightness mix. Injection into a scan cannot measure how the emulsion responded to a brief flash. Require independent repeat estimates to agree within 2% for each nonzero exposure or report calibration failure. Report control uncertainty separately from fixed-exposure tests.
+
+## Decisions fixed before unblinding
+
+Timestamp the blind candidate list and coverage maps and register their checksums before testing. Publish equatorial HEALPix coverage maps at NSIDE 8. Stop at feasibility reporting if either exposure class is absent, one cell accounts for over 10% of total effective exposure, or no plate samples both classes. This concentration check cannot establish homogeneous coverage on its own. Assess sky selection with the reviewers before unblinding.
+
+Use the global exposure-normalized deficit test as the replication benchmark. Require both the global and plate-conditioned one-sided tests to pass at 5% for a deficit claim. Given the blinded plate totals and calibrated exposures, compute the probability under a 50% deficit of meeting both critical counts. Below 80% conditional power, label results exploratory. Show worst-case global results for maximum between-plate baseline rate ratios of 1, 1.25, 1.5, 2 and 5.
+
+As a secondary check include crossing positions grouped by at least half versus less than half of exposure time in umbra. Compute exposure-weighted mean shadow fractions in each group. Run once treating all penumbra as illuminated, then again treating it as shadowed. Report both. Spatially varying defects and clustered events can invalidate both tests.
+
+Release the catalogue, masks, analysis, exclusions and reproducible figures with [APPLAUSE attribution and DOIs](https://www.plate-archive.org/cms/project/disclaimer/). Follow archive permissions and project reporting requirements. A deficit alone cannot establish an orbital population or identify the cause of any flash.
